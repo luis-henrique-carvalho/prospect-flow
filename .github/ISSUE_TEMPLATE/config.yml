@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: LeadOS Planning Notes
+    url: https://github.com/luis-henrique-carvalho/prospect-flow/blob/main/PRD.md
+    about: Check the product requirements document before opening a slice.

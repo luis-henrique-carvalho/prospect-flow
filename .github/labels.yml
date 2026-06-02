@@ -1,0 +1,83 @@
+- name: needs-triage
+  color: "FBCA04"
+  description: "New issue waiting for triage"
+
+- name: afk
+  color: "0E8A16"
+  description: "Can be implemented without human interaction"
+
+- name: hitl
+  color: "B60205"
+  description: "Requires human-in-the-loop decision or review"
+
+- name: blocked
+  color: "5319E7"
+  description: "Cannot proceed due to dependency"
+
+- name: in-progress
+  color: "1D76DB"
+  description: "Work has started"
+
+- name: ready
+  color: "006B75"
+  description: "Ready to start"
+
+- name: done
+  color: "C5DEF5"
+  description: "Completed and verified"
+
+- name: area:ingestion
+  color: "0052CC"
+  description: "Lead ingestion and import pipeline"
+
+- name: area:enrichment
+  color: "0E8A16"
+  description: "Data enrichment from web and social sources"
+
+- name: area:analysis-ai
+  color: "5319E7"
+  description: "AI analysis and maturity scoring"
+
+- name: area:scoring
+  color: "D93F0B"
+  description: "Lead scoring rules and prioritization"
+
+- name: area:matching
+  color: "FBCA04"
+  description: "Opportunity to product matching"
+
+- name: area:pitch
+  color: "C2E0C6"
+  description: "Commercial message and pitch generation"
+
+- name: area:whatsapp
+  color: "006B75"
+  description: "WhatsApp integration and messaging workflows"
+
+- name: area:crm
+  color: "1D76DB"
+  description: "CRM pipeline, kanban, and lead lifecycle"
+
+- name: area:production-ai
+  color: "BFDADC"
+  description: "AI-assisted production workflows"
+
+- name: type:backend
+  color: "E99695"
+  description: "Primarily backend implementation"
+
+- name: type:frontend
+  color: "F9D0C4"
+  description: "Primarily frontend implementation"
+
+- name: type:data
+  color: "BFD4F2"
+  description: "Schema, migrations, and data models"
+
+- name: type:integration
+  color: "C5DEF5"
+  description: "External integrations and webhooks"
+
+- name: type:test
+  color: "D4C5F9"
+  description: "Test coverage and validation"

@@ -1,0 +1,103 @@
+name: LeadOS Vertical Slice
+description: Create a thin, end-to-end implementation slice for LeadOS.
+title: "[slice] "
+labels:
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for tracer-bullet slices.
+        A slice must be independently verifiable end-to-end.
+
+  - type: input
+    id: parent
+    attributes:
+      label: Parent
+      description: Link to parent PRD, plan, or issue.
+      placeholder: "PRD.md or #123"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: slice_type
+    attributes:
+      label: Slice Type
+      options:
+        - AFK
+        - HITL
+      description: AFK can be implemented without human interaction.
+    validations:
+      required: true
+
+  - type: textarea
+    id: blocked_by
+    attributes:
+      label: Blocked by
+      description: List blocking issues, one per line, or write None - can start immediately.
+      placeholder: |
+        #12
+        #19
+    validations:
+      required: true
+
+  - type: textarea
+    id: user_stories
+    attributes:
+      label: User stories covered
+      description: List user story IDs or statements covered by this slice.
+      placeholder: |
+        1) As an operator, I want to import leads by city and category...
+    validations:
+      required: true
+
+  - type: textarea
+    id: what_to_build
+    attributes:
+      label: What to build
+      description: Describe the end-to-end behavior delivered by this slice.
+      placeholder: Describe expected behavior, actor, and observable outcome.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Acceptance criteria
+      description: Concrete, externally verifiable checklist.
+      value: |
+        - [ ] Criterion 1
+        - [ ] Criterion 2
+        - [ ] Criterion 3
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - area:ingestion
+        - area:enrichment
+        - area:analysis-ai
+        - area:scoring
+        - area:matching
+        - area:pitch
+        - area:whatsapp
+        - area:crm
+        - area:production-ai
+    validations:
+      required: true
+
+  - type: dropdown
+    id: technical_type
+    attributes:
+      label: Technical type
+      options:
+        - type:backend
+        - type:frontend
+        - type:data
+        - type:integration
+        - type:test
+    validations:
+      required: true
