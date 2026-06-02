@@ -39,14 +39,19 @@ Use template:
 
 Expected fields:
 
-- Parent
-- Slice Type (AFK/HITL)
-- Blocked by
-- User stories covered
 - What to build
 - Acceptance criteria
 - Area
 - Technical type
+
+Deprecated relationship fields (do not use in issue body):
+
+- Parent
+- Slices linked
+- Blocked by
+- User stories covered
+
+These relationships are now tracked as native GitHub metadata.
 
 ## Recommended project columns
 
@@ -87,9 +92,24 @@ Move card to `Done` when:
 
 ## Dependency rule
 
-- Always fill `Blocked by` in issue body.
-- Prefer creating blocker issues first.
+- Do not track dependencies in issue body sections.
+- Track US -> slice relationships only with native GitHub sub-issues.
+- One slice must have exactly one parent US.
+- Prefer creating blocker issues first and mark blocked work with `blocked` label.
+- If native issue dependency fields are enabled in the repository, use them as source of truth for blockers.
 - Do not start blocked issues unless explicitly accepted as parallel risk.
+
+## Relationship model (source of truth)
+
+- User stories (`[us]`) are parent issues.
+- Slices (`[slice]`) are child issues linked as sub-issues.
+- Parent/child relation must be created in GitHub metadata, not in markdown text.
+- The issue body should keep only functional content (scope and acceptance criteria).
+
+Migration status:
+
+- Legacy textual relationship sections were removed from open US/slice issues.
+- Existing operations must not reintroduce `Parent`, `Slices linked`, `Blocked by`, or `User stories covered` sections.
 
 ## Triage cadence
 
